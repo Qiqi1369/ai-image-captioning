@@ -12,13 +12,13 @@
 <body class="bg-gray-100 min-h-screen">
     <!-- 顶部栏：显示 姓名 + 学号（核心要求） -->
     <div class="bg-blue-600 text-white p-4 text-center text-lg font-bold shadow-md">
-        AI 图像描述生成系统 | 姓名：XXX | 学号：XXXXXXXXXX
+        AI 图像描述生成系统 | 姓名：邱填 | 学号：423240648
     </div>
-
+    
     <div class="max-w-4xl mx-auto p-5 mt-6 bg-white rounded-xl shadow">
         <h1 class="text-2xl font-bold text-center mb-6 text-gray-800">📷 AI 智能看图说话</h1>
         
-        <!-- 参数调整区（可优化、可调参） -->
+        <!-- 参数调整区（可优化、可调参） -->  
         <div class="mb-5 p-4 border rounded-lg bg-gray-50">
             <h3 class="font-semibold mb-2">⚙️ 模型参数调整</h3>
             <div class="grid grid-cols-2 gap-4">
